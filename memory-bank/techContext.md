@@ -3,7 +3,7 @@
 ## Locked stack (per `syllabus.md` §I — do not relitigate)
 
 - **TypeScript**, strict mode — the course's subject matter
-- **Phaser 3** — rendering and input only; never imported by the logic core
+- **Phaser 4** (4.2.1, release "Giedi") — rendering and input only; never imported by the logic core. *Human ruling 2026-09-03: Phaser 4 supersedes the syllabus's Phaser 3 line — stable release, the human's existing Phaser 4 experience, TS-native with shipped types (`node_modules/phaser/types/phaser.d.ts`; single runtime dependency: `eventemitter3`). Standing course rule: when Phaser 3-era tutorials/examples misbehave, suspect the version first, then read the shipped types.*
 - **Vite** — dev server and builds
 - **Vitest** — unit tests for the pure core (introduced Unit 6; the Rule of 500 is the first test target)
 - **JSON data tables + TS interfaces** — typechart, moves, rites, stones, ladders, schedules, flags
@@ -22,13 +22,13 @@ Tiled for tilemaps (Unit 2) · spreadsheet→JSON content pipeline for 67 moves 
 
 ## Environment snapshot (updated 2026-09-03, post first push)
 
-- Node **v25.5.0** — works, but it is the *non-LTS* line; the syllabus calls for Node **LTS** (optional switch to Node 24 via nvm/fnm)
-- npm 11.8.0; no pnpm/yarn/bun installed (the course is npm-first anyway)
+- Node **v24.20.0 LTS** (switched 2026-09-03 from non-LTS v25.5.0: NodeSource repo file repaired `node_22.x` → `node_24.x`, apt downgrade with `--allow-downgrades` — the repo had drifted while 25.5.0 sat installed "locally"); npm **11.19.0** (bundled with Node 24); no pnpm/yarn/bun (the course is npm-first anyway)
 - git 2.47.3 — branch `master`, three commits (`a6a4773`, `d3ab399`, `ddfc91f`); history rewritten 2026-09-03 with the real identity `Corey Dunaway <corey@dunaway.io>` (**repo-local** config — the global config still says `corey@dunaway.io`)
 - **Remotes (first push 2026-09-03):** `origin` = Gitea `git.dunaway.io/owner/knkn` (web UI behind Cloudflare Access; Tailscale-direct `http://lab-tailscale:3000`), fetch + primary push over **SSH** via the per-machine `gitea` alias (→ server LAN IP, port 2222, user `git`), key `~/.ssh/id_ed25519` (Gitea key name "eMachine"); second push URL = GitHub mirror `git@github.com:leftcoastgames/knkn` (same key, registered on account `corey`). **No credential helpers, no tokens in use.** An HTTPS-via-Tailscale remote was tried first and superseded the same day after credential friction (VS Code askpass, no helper configured).
-- **Deploy:** Cloudflare published app `knkn.dunaway.io`; Vite `base: '/'`; build output served by an nginx container (Portainer) on the personal server (`ssh server`) — the human's established pattern for their other Phaser minigames (e.g. `~/pixelgame`, `~/sand-game-with-n-body-gravity`)
+- **Deploy:** Cloudflare published app `knkn.dunaway.io` (route registered); Vite `base: '/'`; served by Portainer container **`knkn-web`** (nginx:alpine, volume `~/opt/web/knkn` → `/usr/share/nginx/html`, on the `web` bridge network alongside the cloudflared tunnel container). The human's established pattern: each deployed game is its own Portainer nginx:alpine container volume-mounted from `~/opt/web/<game>` — **pointdefense** (Missile Command variant, cellular-automata-inspired VFX) and **phix** (Qix variant), both plain JavaScript. Deploy = `npm run build` → copy `dist/` into `~/opt/web/knkn/`.
 - Second dev machine (laptop) with its own `gitea` SSH alias — both machines pushed historically; untested for this repo
 - VS Code is the IDE
+- **Project tooling pinned (2026-09-03):** `phaser` 4.2.1 / `typescript` 7.0.2 / `vite` 8.2.2 — exact pins (upgrades are deliberate acts); `npm install` clean, 19 packages, 0 vulnerabilities
 
 ## Infrastructure decisions (resolved 2026-09-03)
 
