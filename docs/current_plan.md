@@ -33,7 +33,7 @@ From design.md §17:
 - Two one-word docstring fixes open from the restructure: `core/input.ts` module line 2 still names KeyboardInput; `keyboardinput.ts` line 4 still says "alongside KeyboardInput" — both publish into the generated map until fixed and `npm run map` re-run.
 - The gitea alias on eMachine points at the server's LAN IP — fine at home; off-LAN pushes (Tailscale) need a host block using the Tailscale IP.
 - A GitHub PAT sits in plaintext in eMachine's ~/.bash_history (~line 1640) — unused (SSH everywhere); mint-and-scrub if ever needed.
-- Global gitconfig still carries corey@dunaway.io (repo-local overrides with corey@dunaway.io).
+- Global gitconfig: `Corey Dunaway <corey@dunaway.io>` (updated 2026-12-15 — the old gmail default is retired).
 - Design watch items live in the Prototype Watchlist (design.md §16); anything touching the Wane economy is auto-added.
 
 ## Session protocol

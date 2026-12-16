@@ -1,5 +1,5 @@
 /**
- * The project map generator — reads every src/ module and writes memory-bank/projectMap.md.
+ * The project map generator — reads every src/ module and writes docs/PROJECT_MAP.md.
  * Parses the docstring convention (3-line module blocks, 1-line function one-liners) and renders the module map.
  * Strict: exits 1 and writes nothing when any docstring is missing or malformed.
  */
@@ -190,8 +190,8 @@ function main(): void {
     process.exit(1)
   }
   const modules = results.filter((r) => r.kind === "ok").map((r) => r.module)
-  writeFileSync("memory-bank/projectMap.md", renderMap(modules))
-  console.log(`projectmap: wrote memory-bank/projectMap.md — ${modules.length} modules`)
+  writeFileSync("docs/PROJECT_MAP.md", renderMap(modules))
+  console.log(`projectmap: wrote docs/PROJECT_MAP.md — ${modules.length} modules`)
 }
 
 main()

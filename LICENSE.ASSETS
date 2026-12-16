@@ -1,0 +1,23 @@
+# LICENSE.ASSETS — knkn (KON KON)
+
+## Original assets by the repo's owner — CC BY-SA 4.0
+
+Art authored for this project by its owner is licensed under the Creative
+Commons Attribution-ShareAlike 4.0 International license.
+Full text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+## Third-party assets — their own licenses (NOT covered by the GPL or CC BY-SA)
+
+The verbatim license texts live in [`licenses/`](licenses):
+
+| Asset | Author | License | Text |
+|:---|:---|:---|:---|
+| Sprite pack | Elthen (Ahmed E. Elthen) | Elthen's Common Sense License 1.0 | [`licenses/Elthen's Common Sense License 1.0.txt`](licenses/Elthen's%20Common%20Sense%20License%201.0.txt) |
+| Asset pack | Grumpy Function | Grumpy Function License | [`licenses/Grumpy Function License.txt`](licenses/Grumpy%20Function%20License.txt) |
+| Character pack | ansimuz / Super Retro World | Super Retro World Free Characters License | [`licenses/Super Retro World Free Characters License.txt`](licenses/Super%20Retro%20World%20Free%20Characters%20License.txt) |
+
+## Engine & libraries
+
+| Dependency | License |
+|:---|:---|
+| Phaser | MIT (npm dependency) |
