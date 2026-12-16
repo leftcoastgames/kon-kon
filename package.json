@@ -9,6 +9,7 @@
         "preview": "vite preview",
         "map": "node scripts/projectmap.ts",
         "test": "vitest run",
+        "check": "npm test && tsc && npm run map && npm run build",
         "verify": "npm test && tsc && npm run map && npm run build"
     },
     "dependencies": {
