@@ -9,8 +9,8 @@ on:
 
 jobs:
   check:
-    name: check (typecheck, tests, map audit)
-    runs-on: ubuntu-latest
+    name: check
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
