@@ -29,7 +29,7 @@ Before starting any task — including answering a quick question — read every
 2. `docs/product-context.md` — why it exists (learning first)
 3. `docs/system-patterns.md` — locked architecture and patterns
 4. `docs/tech-context.md` — technologies, tooling, environment
-5. `docs/current_plan.md` — where the project stands right now
+5. `docs/ROADMAP.md` — the horizon map; the issue tracker (`gh issue list`) holds the present
 6. `docs/dev_log.md` — done / not-done / decisions
 7. `docs/design.md` — the full game design canon (lock v1.0)
 8. `docs/syllabus.md` — the full course & dev roadmap
@@ -72,7 +72,7 @@ Update the bank:
 
 Conventions:
 
-- `docs/current_plan.md` and `docs/dev_log.md` are the living files — update them with dated, factual entries (current unit, next steps, decisions, blockers).
+- The issue tracker (issues opened and updated via `gh`) and `docs/dev_log.md` are the living surfaces — record activity as issues with dated, factual bodies (current unit, next steps, decisions, blockers); rulings and the done/not-done ledger stay in `dev_log.md`.
 - `design.md` and `syllabus.md` are canon mirrors (seeded verbatim from the original `planning/` documents on 2026-09-03; that folder was retired into git history the same day, so the mirrors are the sole authoritative copies). Update them **only** to record human-issued rulings and changes, faithfully.
 - Record what was decided — never what you'd prefer. No editorializing about the design inside the bank.
-- **Retention (ruled 2026-09-05, amended 2026-09-10 — the bank compression):** session updates keep detail for the **current unit** only; at each unit boundary the previous unit's updates compress to one-liners in `docs/current_plan.md` and their verbatim text moves to `archive/` (`dev_log` Done entries likewise compress to one-liners). The decision log is **never deleted or reworded** — rows older than the last two units migrate verbatim to dated files in `archive/` at unit boundaries. Reference and generated material (the project map, retired lesson notes, the old instructions copy) lives in `archive/`, read on demand. The context and canon files (brief, product context, patterns, tech, design, syllabus) are reference, not history — keep them clean and concise; they change only by human ruling. Run a compression pass at every unit completion; deep history lives in git.
+- **Retention (ruled 2026-09-05, amended 2026-09-10, tracker amended 2026-12-18 — the bank compression):** session updates keep detail for the **current unit** only; at each unit boundary the previous unit's updates compress to one-liners in the tracker (the ROADMAP's lines or issue comments) and their verbatim text moves to `archive/` (`dev_log` Done entries likewise compress to one-liners). The decision log is **never deleted or reworded** — rows older than the last two units migrate verbatim to dated files in `archive/` at unit boundaries. Reference and generated material (the project map, retired lesson notes, the old instructions copy) lives in `archive/`, read on demand. The context and canon files (brief, product context, patterns, tech, design, syllabus) are reference, not history — keep them clean and concise; they change only by human ruling. Run a compression pass at every unit completion; deep history lives in git.
