@@ -1,4 +1,4 @@
-# KON KON (knkn)
+# kon-kon
 
 A learning project: the human owner is the student, the game is the
 curriculum. Every line of code is typed by the human; the AI agent's role
@@ -23,6 +23,13 @@ npm run dev        # the vite dev server
   `techContext.md`, `archive/`, and the generated `PROJECT_MAP.md`
 - `licenses/` — third-party asset licenses (sprites, fonts)
 - `tiled/` — tilemaps
+
+## Credits
+
+KON KON is built by Corey Dunaway (corey@dunaway.io) as a learning
+project — every line is hand-typed by the student. The fleet
+conventions live in the
+[standards repo](https://github.com/leftcoastgames/standards).
 
 ## License
 
