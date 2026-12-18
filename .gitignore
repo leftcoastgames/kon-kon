@@ -16,15 +16,5 @@ node_modules/
 dist/
 
 # Local-only planning notes
-*plan/nohup.out
-*.log
-__pycache__/
-*.pyc
-.coverage
-.coverage.*
-coverage.xml
-playwright-report/
-test-results/
-axe-report/
-.vite/
-*.tsbuildinfo
+*plan/
+nohup.out
