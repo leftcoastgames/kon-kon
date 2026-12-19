@@ -15,7 +15,7 @@
         "check": "npm test && tsc && npm run map && npm run build && echo 'STUB: a11y - hand-roll tracked in #16' && echo 'STUB: credits - the placeholder art awaits the owners attribution facts (#17)'"
     },
     "devDependencies": {
-        "@types/node": "^26.4.1",
+        "@types/node": "^26.6.12",
         "phaser": "^4.3.0",
         "typescript": "^7.0.2",
         "vite": "^8.4.4",
