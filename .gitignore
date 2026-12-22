@@ -29,3 +29,6 @@ test-results/
 axe-report/
 .vite/
 *.tsbuildinfo
+
+# Agent scratch (generated) — never tracked
+memory-bank/
