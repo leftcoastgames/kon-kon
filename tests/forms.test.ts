@@ -1,4 +1,8 @@
-// The forms-table suite — the sheet's structural invariants: nine rows, unique ids, BST 750, caps under the ceiling.
+/**
+ * The forms-table suite.
+ * Produces: the sheet's structural invariants — nine rows, unique ids, BST 750, caps under the ceiling.
+ * Consumes: FOX_FORMS (data/forms).
+ */
 import { describe, it, expect } from "vitest"
 import { FOX_FORMS } from "../src/data/forms"
 

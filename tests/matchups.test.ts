@@ -1,4 +1,8 @@
-// The matchup sweep — every roster pair, both channels, across the level and power grids, bounded by the ruled envelope.
+/**
+ * The matchup sweep.
+ * Produces: every roster pair, both channels, across the level and power grids, bounded by the ruled envelope.
+ * Consumes: damage, hitsToKo, Die (core/damage); actualStat, maxHp, FOX_CURVE (core/stats); FOX_FORMS (data/forms).
+ */
 import { describe, it, expect } from "vitest"
 import { damage, hitsToKo, type Die } from "../src/core/damage"
 import { actualStat, maxHp, FOX_CURVE, type GrowthCurve } from "../src/core/stats"
@@ -31,7 +35,7 @@ const ROSTER: readonly Spirit[] = FOX_FORMS.map((form) => ({
   curve: FOX_CURVE
 }))
 
-// Hits to KO through one channel: the attacker's strike stat against the defender's matching wall.
+/** Hits to KO through one channel: the attacker's strike stat against the defender's matching wall. */
 function hits(
   attacker: Spirit,
   defender: Spirit,

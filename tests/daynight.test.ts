@@ -1,4 +1,8 @@
-// The day/night tint suite — the phase table's contract as assertions: every edge probed on both sides.
+/**
+ * The day/night tint suite.
+ * Produces: the phase table's contract as assertions — every edge probed on both sides.
+ * Consumes: tintForHour (core/daynight).
+ */
 import { describe, it, expect } from "vitest"
 import { tintForHour } from "../src/core/daynight"
 

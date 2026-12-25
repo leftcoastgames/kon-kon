@@ -1,4 +1,8 @@
-// The typechart suite — the ruled chart pinned verbatim, its legend enforced, its load-bearing cells named.
+/**
+ * The typechart suite.
+ * Produces: the ruled chart pinned verbatim, its legend enforced, its load-bearing cells named.
+ * Consumes: TYPECHART (data/typechart).
+ */
 import { describe, it, expect } from "vitest"
 import { TYPECHART } from "../src/data/typechart"
 
