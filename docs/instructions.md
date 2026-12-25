@@ -1,8 +1,6 @@
 # instructions.md — Agent Rules for the KON KON Repository
 
-**mode: learning**
-
-class: game
+class: experimental game
 
 gates: tests on, map on, comments on, a11y stub(#16), credits stub(#17)
 
