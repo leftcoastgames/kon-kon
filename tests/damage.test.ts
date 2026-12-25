@@ -1,4 +1,8 @@
-// The damage-formula suite — hand-computed hits, cancellation proofs, injected dice, and float tolerances.
+/**
+ * The damage-formula suite.
+ * Produces: hand-computed hit assertions, cancellation proofs, injected dice, and float tolerances.
+ * Consumes: damage, hitsToKo, Die (core/damage); stageMultiplier (core/stages); actualStat, maxHp, FOX_CURVE (core/stats).
+ */
 import { describe, it, expect } from "vitest"
 import { damage, hitsToKo, type Die } from "../src/core/damage"
 import { stageMultiplier } from "../src/core/stages"

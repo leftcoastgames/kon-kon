@@ -1,4 +1,8 @@
-// The stat-formula suite — hand-computed expectations for cap-grown stats and the HP law.
+/**
+ * The stat-formula suite.
+ * Produces: hand-computed expectations for cap-grown stats and the HP law.
+ * Consumes: actualStat, maxHp, FOX_CURVE (core/stats).
+ */
 import { describe, it, expect } from "vitest"
 import { actualStat, maxHp, FOX_CURVE } from "../src/core/stats"
 

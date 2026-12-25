@@ -1,4 +1,8 @@
-// The harness canary — proves the /tests wiring, relative imports, and the runner itself.
+/**
+ * The harness canary.
+ * Produces: proof the /tests wiring, the relative imports, and the runner itself work.
+ * Consumes: axis (core/input).
+ */
 import { describe, it, expect } from "vitest"
 import { axis } from "../src/core/input"
 

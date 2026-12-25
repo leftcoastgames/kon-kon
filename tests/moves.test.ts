@@ -1,5 +1,8 @@
-// The moves suite — the 54 canon-named moves: id pins, load-bearing numbers, schema-shape invariants,
-// and the stones/ladders joins.
+/**
+ * The moves suite.
+ * Produces: the 54 canon-named moves' id pins, load-bearing numbers, schema-shape invariants, and the stones/ladders joins.
+ * Consumes: MOVES (data/moves); STONES (data/stones); LADDERS (data/ladders).
+ */
 import { describe, it, expect } from "vitest"
 import { MOVES } from "../src/data/moves"
 import { STONES } from "../src/data/stones"

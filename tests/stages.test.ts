@@ -1,4 +1,8 @@
-// The stage-multiplier suite — pins the ruled ±6 table exactly, and its near-symmetry.
+/**
+ * The stage-multiplier suite.
+ * Produces: the ruled ±6 table pinned exactly, and its near-symmetry.
+ * Consumes: stageMultiplier (core/stages).
+ */
 import { describe, it, expect } from "vitest"
 import { stageMultiplier } from "../src/core/stages"
 
