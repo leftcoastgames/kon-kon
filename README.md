@@ -2,10 +2,14 @@
 
 A learning project: the human owner is the student, the game is the
 curriculum. Every line of code is typed by the human; the AI agent's role
-is instructor, reviewer, and record-keeper — never implementer (`mode:
-learning`, see `docs/instructions.md`).
+is instructor, reviewer, and record-keeper — never implementer (see
+`docs/instructions.md`).
 
 A 2D game built with Phaser 4 + TypeScript + Vite.
+
+[![Documentation Status](https://readthedocs.org/projects/kon-kon/badge/?version=latest)](https://kon-kon.readthedocs.io/en/latest/)
+
+Status: experimental · the human learns TypeScript by building KON KON
 
 ## The gate
 
