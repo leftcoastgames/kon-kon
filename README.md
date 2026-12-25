@@ -7,6 +7,10 @@ is instructor, reviewer, and record-keeper — never implementer (see
 
 A 2D game built with Phaser 4 + TypeScript + Vite.
 
+**Docs:** [kon-kon.readthedocs.io](https://kon-kon.readthedocs.io/en/latest/) — the gate, the project map, the curriculum.
+
+![KON KON — the fox on the town green, villagers and statue](docs/assets/hero.png)
+
 [![Documentation Status](https://readthedocs.org/projects/kon-kon/badge/?version=latest)](https://kon-kon.readthedocs.io/en/latest/)
 
 Status: experimental · the human learns TypeScript by building KON KON
