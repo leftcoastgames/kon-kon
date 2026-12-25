@@ -1,3 +1,8 @@
+/**
+ * The town tileset.
+ * Produces: the 16×16 town tile definitions (408 tiles) the town map's layers reference.
+ * Consumes: public/assets/exterior_grumpyfunction.png (the Grumpy Function pack).
+ */
 <?xml version="1.0" encoding="UTF-8"?>
 <tileset version="1.10" tiledversion="1.11.0" name="town" tilewidth="16" tileheight="16" tilecount="408" columns="24">
  <image source="../public/assets/exterior_grumpyfunction.png" width="384" height="272"/>
